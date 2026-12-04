@@ -65,7 +65,7 @@ namespace ToDo.Api.Endpoints
 
             var toDoItemDto = mapper.Map<ToDoItemDto>(toDoItem);
 
-            return Results.Created($"/pendientes/{toDoItem.Id}", toDoItemDto);
+            return Results.Created($"/api/pendientes/{toDoItem.Id}", toDoItemDto);
         }
 
 
